@@ -30,7 +30,7 @@ jobs:
         run: quarto install tinytex --no-prompt
 
       - name: Renderowanie notatnika do PDF
-        run: quarto render raport.ipynb --to pdf
+        run: quarto render raport.ipynb --to pdf --execute
 
       - name: Zapisanie PDF jako artefakt
         uses: actions/upload-artifact@v4
