@@ -27,6 +27,8 @@ jobs:
         uses: quarto-dev/quarto-actions/setup@v2
 
       - name: Instalacja TinyTeX (LaTeX do generowania PDF)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: quarto install tinytex --no-prompt
 
       - name: Renderowanie notatnika do PDF
